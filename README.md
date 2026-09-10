@@ -1,8 +1,8 @@
 # QueryMind
 
-AI-powered natural language database explorer — ask questions in plain English, get SQL, results, charts, and explanations.
+QueryMind is a full-stack natural-language database explorer that turns plain-English questions into safe PostgreSQL queries, results, charts, and explanations. It combines a Kotlin/Spring Boot API, React client, Claude-powered SQL generation, schema-aware context selection, and defense-in-depth query safety.
 
-![QueryMind Demo](docs/demo.png)
+The project is designed for teams that need self-service access to operational data without giving users unrestricted write access or requiring engineers to answer every ad hoc data request.
 
 ## Architecture
 
@@ -23,7 +23,7 @@ User → React Frontend → Spring Boot API → ┬→ Claude API (SQL generatio
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/querymind.git
+   git clone https://github.com/onkardangi/QueryMind.git
    cd querymind
    ```
 
